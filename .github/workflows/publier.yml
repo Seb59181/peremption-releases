@@ -1,0 +1,18 @@
+name: Publier la version
+on:
+  push:
+    branches: [publication]
+permissions:
+  contents: write
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sha256sum -c sha256.txt
+          V=$(cat version.txt)
+          if gh release view "v$V" >/dev/null 2>&1; then echo "v$V déjà publiée"; exit 0; fi
+          gh release create "v$V" "peremption-$V.apk" --target main --title "Péremption $V" --notes-file notes.md
