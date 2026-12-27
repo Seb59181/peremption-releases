@@ -1,6 +1,5 @@
-Nouvel accueil, plus pratique.
+Liste de courses améliorée.
 
-- Les 7 prochains jours en haut : touchez un jour pour voir ce qu'il faut finir.
-- Produits regroupés par urgence, en lignes compactes.
-- Barre en bas : Produits, Courses, ajout au centre, Cuisiner et Plus.
-- Touchez un produit : sa fiche monte du bas, avec quantité, Consommé, Ouvert, Jeté et Modifier.
+- Plusieurs listes, chacune avec son titre : « Nouvelle liste », puis passez de l'une à l'autre en haut. Le crayon renomme ou supprime.
+- Pendant la saisie, les produits déjà notés sont proposés : touchez-en un pour l'ajouter.
+- Listes et titres partagés entre les téléphones de la famille.
