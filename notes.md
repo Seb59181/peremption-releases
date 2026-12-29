@@ -1,7 +1,3 @@
-Des listes de courses mieux rangées.
+Correction de la saisie de la date.
 
-- Les listes sont regroupées par date. Touchez une liste pour la déplier ou la replier.
-- Les rayons (Frais, Épicerie, Dans le panier…) se replient aussi, et le restent.
-- « Supprimer la liste », une fois les courses faites, la range dans les archives.
-- « Nouvelle liste » propose de repartir d'une ancienne liste ou d'une archive.
-- Clafoutis, fricadelles et pâtisseries sont rangés dans le bon rayon.
+- « Saisir la date » et « À dater » ouvrent bien le calendrier devant la fiche. Il restait caché derrière, et toucher le champ de date ne faisait rien.
